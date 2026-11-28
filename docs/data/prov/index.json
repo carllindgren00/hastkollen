@@ -118,5 +118,15 @@
 "picked": "2026-11-27T19:07+01:00",
 "minsToStart": 109,
 "settled": true
+},
+{
+"id": "V65_2026-11-28_96_3",
+"kind": "V65",
+"date": "2026-11-28",
+"track": "Biri",
+"start": "2026-11-28T19:23:00",
+"picked": "2026-11-28T17:49+01:00",
+"minsToStart": 94,
+"settled": false
 }
 ]
