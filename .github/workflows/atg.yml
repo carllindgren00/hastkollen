@@ -14,6 +14,10 @@ on:
         description: "Skicka en testnotis till ntfy"
         type: boolean
         default: false
+      lite:
+        description: "Bara oddslogg, provspel och notiser (för den externa klockan, cron-job.org)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -72,7 +76,7 @@ jobs:
         id: plan
         run: |
           h=$(date -u +%H); m=$(date -u +%M); full=0
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then full=1; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.lite }}" != "true" ]; then full=1; fi
           if [ "${{ steps.snap.outputs.taken }}" != "0" ]; then full=1; fi
           if [ "$m" -lt 30 ] && { [ "$h" = "08" ] || [ "$h" = "18" ]; }; then full=1; fi
           echo "full=$full" >> "$GITHUB_OUTPUT"
