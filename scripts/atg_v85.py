@@ -1,6 +1,6 @@
-"""Hämtar V85- eller V65-data från ATG och skriver den JSON som appen Travhästarna läser.
+"""Hämtar V75-, V65-, V64- eller GS75-data från ATG och skriver den JSON som appen Travhästarna läser.
 
-Användning: python3 scripts/atg_v85.py <cachekatalog> .work/v85.json [V85|V65|V64|GS75|DUBBEL]  (krypteras sedan med scripts/seal.py)
+Användning: python3 scripts/atg_v85.py <cachekatalog> .work/v85.json [V75|V65|V64|GS75|DUBBEL]  (krypteras sedan med scripts/seal.py)
 V-spelen skriver <ut>.json med aktuell omgång, <ut>-hist-ÅÅÅÅ-MM.json med avgjorda omgångar per månad
 och <ut>-hist.json med listan över månader. Bara den månad som ändrats behöver sparas om.
 DUBBEL skriver närmaste Dagens Dubbel och Lunchdubbel.
@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 API = "https://www.atg.se/services/racinginfo/v1/api"
 START = dt.date(2026, 1, 1)
-GAME = sys.argv[3] if len(sys.argv) > 3 else "V85"  # spelformen: V85, V65, V64, GS75 eller DUBBEL
+GAME = sys.argv[3] if len(sys.argv) > 3 else "V75"  # spelformen: V75, V65, V64, GS75 eller DUBBEL
 SEX = {"mare": "sto", "gelding": "valack", "stallion": "hingst"}
 
 
@@ -194,7 +194,7 @@ def build_dd(today, kind="dd"):
             legs = []
             for r in g["races"]:
                 vp = ((r.get("pools") or {}).get("vinnare") or {}).get("turnover")
-                legs.append({"race": r["number"], "track": r["track"]["name"], "start": r.get("startTime"),
+                legs.append({"race": r["number"], "track": r["track"]["name"], "start": r.get("startTime"), "sport": r.get("sport"),
                              "len": leg_len(r), "vp": None if vp is None else vp / 100,
                              "h": [[s["number"], s["horse"]["name"], name(s.get("driver")),
                                     0 if s.get("scratched") else odds(s)] for s in r["starts"]]})

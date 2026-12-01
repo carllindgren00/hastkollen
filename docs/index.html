@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Travhästarna</title>
-<meta name="description" content="Kupongförslag för V85, V65, V64, GS75, Dagens Dubbel och Lunchdubbel, med data från ATG.">
+<meta name="description" content="Kupongförslag för V75, V65, V64, GS75, Dagens Dubbel och Lunchdubbel, med data från ATG.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#050b08">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -260,7 +260,7 @@ input:not([type=range]):not([type=checkbox]),select,textarea{font-size:16px!impo
 body{font-variant-numeric:tabular-nums;background:var(--bg)}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;transition:background .6s;
   background:radial-gradient(520px 380px at 90% -8%,var(--glow),transparent 70%),radial-gradient(460px 460px at -15% 40%,rgba(59,130,246,.14),transparent 70%),radial-gradient(500px 400px at 50% 110%,rgba(52,211,153,.08),transparent 70%)}
-body[data-tint=V85]{--g1:#34d399;--g2:#047857;--glow:rgba(52,211,153,.32)}
+body[data-tint=V85],body[data-tint=V75]{--g1:#34d399;--g2:#047857;--glow:rgba(52,211,153,.32)}
 body[data-tint=V65]{--g1:#60a5fa;--g2:#1d4ed8;--glow:rgba(59,130,246,.38)}
 body[data-tint=V64]{--g1:#a78bfa;--g2:#6d28d9;--glow:rgba(139,92,246,.36)}
 body[data-tint=GS75]{--g1:#fb923c;--g2:#c2410c;--glow:rgba(249,115,22,.32)}
@@ -307,6 +307,18 @@ h2{font-size:1.25rem;font-weight:800}
 @keyframes drop{from{transform:translate(-50%,-80px)}}
 
 #kMain{display:flex;flex-direction:column;gap:16px}
+.rec{display:flex;flex-direction:column;gap:12px}
+.rec .opt{background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.28);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rec .opt.alt{background:var(--sunk);border-color:var(--line)}
+.rec .opt h4{margin:0;font-size:1rem;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rec .opt h4 span{font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:#6ee7b7}
+.rec .rows{display:flex;flex-wrap:wrap;gap:10px 22px}
+.rec .row{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:1.05rem}
+.rec .row .num{min-width:38px;height:38px;font-size:1.05rem}
+.rec p{margin:0;font-size:.88rem;color:var(--muted)}
+.rec p b{color:var(--fg)}
+.rec .stop{background:var(--warn-soft);border:1px solid rgba(244,63,94,.35);border-radius:20px;padding:14px 16px}
+.rec .stop b{color:#fda4af}
 /* toppraden på undersidorna */
 .top{align-items:center;min-height:44px}
 .back{display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 14px 0 8px;border-radius:20px;background:var(--sunk);border:1px solid var(--line);color:var(--fg);font-weight:700;font-size:.95rem}
@@ -414,7 +426,7 @@ h2{font-size:1.25rem;font-weight:800}
   </div>
 
   <div class="mode gamesel" id="gameSel" role="radiogroup" aria-label="Spel">
-    <button type="button" data-g="V85" role="radio">V85</button>
+    <button type="button" data-g="V75" role="radio">V75</button>
     <button type="button" data-g="V65" role="radio">V65</button>
     <button type="button" data-g="V64" role="radio">V64</button>
     <button type="button" data-g="GS75" role="radio">GS75</button>
@@ -444,11 +456,11 @@ h2{font-size:1.25rem;font-weight:800}
     <div class="hsec">Kommande</div>
     <div class="gcard tl" id="hList"><p>Läser in spelen…</p></div>
     <div class="hsec">Spel och verktyg</div>
-    <div class="appgrid"><button type="button" class="app" data-go="V85"><span class="ic" style="background:linear-gradient(135deg,#34d399,#047857);--c:#10b981">V85</span><span>V85</span></button><button type="button" class="app" data-go="V65"><span class="ic" style="background:linear-gradient(135deg,#60a5fa,#1d4ed8);--c:#3b82f6">V65</span><span>V65</span></button><button type="button" class="app" data-go="V64"><span class="ic" style="background:linear-gradient(135deg,#a78bfa,#6d28d9);--c:#8b5cf6">V64</span><span>V64</span></button><button type="button" class="app" data-go="GS75"><span class="ic" style="background:linear-gradient(135deg,#fb923c,#c2410c);--c:#f97316">GS75</span><span>GS75</span></button><button type="button" class="app" data-go="DD"><span class="ic" style="background:linear-gradient(135deg,#2dd4bf,#0f766e);--c:#14b8a6">DD</span><span>Dagens D.</span></button><button type="button" class="app" data-go="LD"><span class="ic" style="background:linear-gradient(135deg,#fbbf24,#b45309);--c:#f59e0b">LD</span><span>Lunch D.</span></button><button type="button" class="app" data-tab="t-kassa"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18"/><circle cx="16.5" cy="15" r="1.3" fill="currentColor"/></svg></span><span>Kassa</span></button><button type="button" class="app" data-tab="t-andel"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 4.5"/></svg></span><span>Andelar</span></button><button type="button" class="app" data-tab="t-hist"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span>Historik</span></button><button type="button" class="app" data-tab="t-inst"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9 5.6-.8z"/></svg></span><span>Modell</span></button><button type="button" class="app" data-tab="t-logg"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span>Logg och notiser</span></button><button type="button" class="app" data-tab="t-prov"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></span><span>Provspel</span></button></div>
+    <div class="appgrid"><button type="button" class="app" data-go="V75"><span class="ic" style="background:linear-gradient(135deg,#34d399,#047857);--c:#10b981">V75</span><span>V75</span></button><button type="button" class="app" data-go="V65"><span class="ic" style="background:linear-gradient(135deg,#60a5fa,#1d4ed8);--c:#3b82f6">V65</span><span>V65</span></button><button type="button" class="app" data-go="V64"><span class="ic" style="background:linear-gradient(135deg,#a78bfa,#6d28d9);--c:#8b5cf6">V64</span><span>V64</span></button><button type="button" class="app" data-go="GS75"><span class="ic" style="background:linear-gradient(135deg,#fb923c,#c2410c);--c:#f97316">GS75</span><span>GS75</span></button><button type="button" class="app" data-go="DD"><span class="ic" style="background:linear-gradient(135deg,#2dd4bf,#0f766e);--c:#14b8a6">DD</span><span>Dagens D.</span></button><button type="button" class="app" data-go="LD"><span class="ic" style="background:linear-gradient(135deg,#fbbf24,#b45309);--c:#f59e0b">LD</span><span>Lunch D.</span></button><button type="button" class="app" data-tab="t-kassa"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18"/><circle cx="16.5" cy="15" r="1.3" fill="currentColor"/></svg></span><span>Kassa</span></button><button type="button" class="app" data-tab="t-andel"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 4.5"/></svg></span><span>Andelar</span></button><button type="button" class="app" data-tab="t-hist"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span>Historik</span></button><button type="button" class="app" data-tab="t-inst"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9 5.6-.8z"/></svg></span><span>Modell</span></button><button type="button" class="app" data-tab="t-logg"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span>Logg och notiser</span></button><button type="button" class="app" data-tab="t-prov"><span class="ic g"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></span><span>Provspel</span></button></div>
   </section>
 
   <section class="panel" id="p-spel" hidden>
-    <div class="ghead"><span class="gic" id="gIc">V85</span><div><h2 id="gTrack">&nbsp;</h2><p class="sub" id="dateline"></p><span class="cdpill" id="gCd" hidden><span class="dot"></span><span></span></span></div></div>
+    <div class="ghead"><span class="gic" id="gIc">V75</span><div><h2 id="gTrack">&nbsp;</h2><p class="sub" id="dateline"></p><span class="cdpill" id="gCd" hidden><span class="dot"></span><span></span></span></div></div>
     <div class="next jp" id="jpBox" hidden><b id="jpTitle"></b><span id="jpText"></span></div>
     <div class="next" id="nextBox" hidden><b id="nextTitle"></b><span id="nextText"></span></div>
     <p class="info" id="roundInfo"></p>
@@ -496,6 +508,8 @@ h2{font-size:1.25rem;font-weight:800}
       <h2 id="ddTitle">Dagens Dubbel</h2>
       <p id="ddMeta"></p>
       <div class="next" id="ddWarn" hidden><b>Oddsen är tunna än</b><span id="ddWarnText"></span></div>
+      <div class="rec" id="ddRec"></div>
+      <h3 style="margin-top:6px">Eller bygg en egen kupong</h3>
       <div class="budget-row"><label for="ddBudget">Din budget</label><span class="budget-val" id="ddBudgetOut"></span></div>
       <div class="presets" id="ddPresets"></div>
       <input type="range" id="ddBudget" min="10" max="1000" step="10" value="100" aria-label="Budget i kronor">
@@ -522,7 +536,7 @@ h2{font-size:1.25rem;font-weight:800}
     </div>
     <div class="card">
       <h2>Så räknar den</h2>
-      <p>I Dagens Dubbel och Lunchdubbel ska du pricka vinnarna i två lopp. ATG behåller 25 % av insatserna, mot 35 % på V85, och visar vad varje kombination betalar.</p>
+      <p>I Dagens Dubbel och Lunchdubbel ska du pricka vinnarna i två lopp. ATG behåller 25 % av insatserna, mot 35 % på V75, och visar vad varje kombination betalar.</p>
       <p><strong>Chansen</strong> för en kombination räknas från vinnaroddsen i de två loppen. <strong>Värde</strong> är chansen gånger oddset: 1,0 betyder att kombinationen betalar precis vad chansen motiverar, och över 1,0 att den betalar mer.</p>
       <p>Kupongen byggs som hos ATG: några hästar i varje lopp, och alla kombinationer av dem spelas. 3 hästar i första loppet och 2 i andra blir 3 × 2 = 6 rader. Appen lägger till en häst i taget där den gör kupongen mest nytta, tills budgeten är slut eller fler hästar inte gör den bättre.</p>
       <p><strong>Max chans</strong> tar hästarna som oftast vinner. <strong>Balans</strong> och <strong>Jaga värde</strong> väger också in vad kombinationerna betalar, mer eller mindre.</p>
@@ -563,7 +577,7 @@ h2{font-size:1.25rem;font-weight:800}
       <div class="next" id="kWarn" hidden><b id="kWarnTitle"></b><span id="kWarnText"></span></div>
       <div class="card">
         <h2>Lägg till ett spel</h2>
-        <div class="field"><label for="kGame">Spel</label><select id="kGame"><option>V85</option><option>V65</option><option>V64</option><option>GS75</option><option value="DD">Dagens Dubbel</option><option value="LD">Lunchdubbel</option><option>Annat</option></select></div>
+        <div class="field"><label for="kGame">Spel</label><select id="kGame"><option>V75</option><option>V85</option><option>V65</option><option>V64</option><option>GS75</option><option value="DD">Dagens Dubbel</option><option value="LD">Lunchdubbel</option><option>Annat</option></select></div>
         <div class="field"><label for="kDate">Datum</label><input type="date" id="kDate" style="width:auto"></div>
         <div class="field"><label for="kStake">Insats (kr)</label><input type="text" id="kStake" inputmode="decimal"></div>
         <div class="field"><label for="kWin">Vinst (kr)</label><input type="text" id="kWin" inputmode="decimal" value="0"></div>
@@ -613,7 +627,7 @@ h2{font-size:1.25rem;font-weight:800}
       <h2>Test på årets omgångar</h2>
       <p id="testIntro"></p>
       <div class="tbl"><table id="testTbl"></table></div>
-      <p class="small">Storvinst lever på enstaka stora vinster, så resultatet beror mycket på tur, och inställningarna valdes på V85-omgångarna. Testet är för litet för att säga att modellen slår spelet. ATG betalar i snitt tillbaka 65 % av insatsen, så allt över det är bättre än snittspelaren. Slutodds och slutlig spelprocent finns först precis före start, så testet är snällare mot modellen än verkligheten.</p>
+      <p class="small">Storvinst lever på enstaka stora vinster, så resultatet beror mycket på tur, och inställningarna valdes på V85-omgångarna 2025–2026. Testet är för litet för att säga att modellen slår spelet. ATG betalar i snitt tillbaka 65 % av insatsen, så allt över det är bättre än snittspelaren. Slutodds och slutlig spelprocent finns först precis före start, så testet är snällare mot modellen än verkligheten.</p>
     </div>
     <div class="card">
       <h2>Vinnarnas odds</h2>
@@ -621,7 +635,7 @@ h2{font-size:1.25rem;font-weight:800}
       <div class="bars" id="oddsBars"></div>
     </div>
     <div class="card">
-      <h2>Kuskar med flest <span class="gname">V85</span>-segrar</h2>
+      <h2>Kuskar med flest <span class="gname">V75</span>-segrar</h2>
       <p>Räknat på årets omgångar.</p>
       <div class="bars" id="kuskBars"></div>
     </div>
@@ -636,7 +650,7 @@ h2{font-size:1.25rem;font-weight:800}
   <section class="panel" id="p-logg" hidden>
     <div class="card">
       <h2>Notiser 30 minuter före start</h2>
-      <p>Du kan få en notis i mobilen en halvtimme före V85, V65, V64, GS75, Dagens Dubbel och Lunchdubbel. Den skickas via gratisappen ntfy. Gör så här en gång:</p>
+      <p>Du kan få en notis i mobilen en halvtimme före V75, V65, V64, GS75, Dagens Dubbel och Lunchdubbel. Den skickas via gratisappen ntfy. Gör så här en gång:</p>
       <ol>
         <li>Hitta på ett eget kanalnamn som är svårt att gissa, till exempel <b>trav-</b> följt av 12 slumpade bokstäver och siffror. Den som kan namnet kan se och skicka notiser i kanalen.</li>
         <li>Installera appen <b>ntfy</b> från App Store eller Google Play. Tryck på plus, skriv kanalnamnet och välj Subscribe. Tillåt notiser.</li>
@@ -664,7 +678,7 @@ h2{font-size:1.25rem;font-weight:800}
     </div>
     <div class="card">
       <h2>Odds före start</h2>
-      <p>Testerna i appen använder slutodds, som du inte har när du lämnar in kupongen. Här sparas ATG:s odds och spelprocent för V85, V65, Dagens Dubbel och Lunchdubbel varje halvtimme de sista 2,5 timmarna före start, plus en gång tidigare samma dag. Efter några veckor kan modellen testas och ställas in med de siffror du faktiskt hade.</p>
+      <p>Testerna i appen använder slutodds, som du inte har när du lämnar in kupongen. Här sparas ATG:s odds och spelprocent för V75, V65, V64, GS75, Dagens Dubbel och Lunchdubbel varje halvtimme de sista 2,5 timmarna före start, plus en gång tidigare samma dag. Efter några veckor kan modellen testas och ställas in med de siffror du faktiskt hade.</p>
     </div>
     <div class="card">
       <h2>Sparade omgångar</h2>
@@ -681,9 +695,9 @@ h2{font-size:1.25rem;font-weight:800}
   <section class="panel" id="p-inst" hidden>
     <div class="card">
       <h2>Så tänker modellen</h2>
-      <p><strong>Vinstchans</strong> räknas från vinnaroddsen. Där spelar fler proffs, så oddsen är en skarpare bedömning än <span class="gname">V85</span>-procenten.</p>
-      <p><strong>Värde</strong> är vinstchansen delad med spelprocenten på <span class="gname">V85</span>. En häst som vinner i 20 % av fallen men bara är spelad av 8 % ger mycket mer pengar när den vinner, eftersom färre delar på potten.</p>
-      <p><strong>Utdelningen</strong> uppskattas från spelprocenten och ATG:s regler: 65 % av insatserna går tillbaka till spelarna, och en fast del går till högsta vinstklassen: 19,5 % av omsättningen för 8 rätt på V85, 38 % för 6 rätt på V65, 36 % för 6 rätt på V64 och 30 % för 7 rätt på GS75. Potten delas på alla som har samma vinnare.</p>
+      <p><strong>Vinstchans</strong> räknas från vinnaroddsen. Där spelar fler proffs, så oddsen är en skarpare bedömning än <span class="gname">V75</span>-procenten.</p>
+      <p><strong>Värde</strong> är vinstchansen delad med spelprocenten på <span class="gname">V75</span>. En häst som vinner i 20 % av fallen men bara är spelad av 8 % ger mycket mer pengar när den vinner, eftersom färre delar på potten.</p>
+      <p><strong>Utdelningen</strong> uppskattas från spelprocenten och ATG:s regler: 65 % av insatserna går tillbaka till spelarna, och en fast del går till högsta vinstklassen: 26 % av omsättningen för 7 rätt på V75, 38 % för 6 rätt på V65, 36 % för 6 rätt på V64 och 30 % för 7 rätt på GS75. Potten delas på alla som har samma vinnare.</p>
       <p><strong>Storvinst</strong> väljer enskilda rader i stället för ett helt system. Varje tänkbar rad får en poäng av chansen gånger värdet, och de rader som skulle betala för lite vid alla rätt tas bort. Rader med bara favoriter försvinner alltså, och pengarna går till rader som betalar stort när de går in. Du träffar mer sällan, men när du träffar är det på riktigt.</p>
       <p><strong>Kalibrering.</strong> På årets 480 lopp vann stora skrällar mer sällan än oddsen säger (1,1 % mot 1,6 %). Därför är oddsvikten 1,1 i stället för 1,0. Underspelade hästar vann ändå klart oftare än spelprocenten antyder, och det är det värdet modellen jagar.</p>
       <p><strong>Värde mot snittet</strong> jämför kupongens förväntade utdelning för <span class="gn">8</span> rätt per krona med vad en genomsnittlig spelare får. Över 1,0 betyder att du får mer tillbaka per krona än snittet när du träffar.</p>
@@ -694,8 +708,8 @@ h2{font-size:1.25rem;font-weight:800}
     </div>
     <div class="card">
       <h2>Om datan</h2>
-      <p>All data kommer från ATG: startlistor, vinnarodds, V85-procent, tränare, skor, resultat och utdelning för alla <span class="gname">V85</span>-omgångar i år. Form är hästens starter i år, med antal segrar, andraplatser och tredjeplatser.</p><p>GitHub Actions hämtar datan från ATG varje vardagskväll och flera gånger på helgen och sparar den i repot. Tiden högst upp visar när den hämtades.</p>
-      <p class="src">Källa: <a id="srcLink" href="https://www.atg.se/V85" target="_blank" rel="noopener">atg.se</a></p>
+      <p>All data kommer från ATG: startlistor, vinnarodds, spelprocent, tränare, skor, resultat och utdelning för alla <span class="gname">V75</span>-omgångar i år. Form är hästens starter i år, med antal segrar, andraplatser och tredjeplatser.</p><p>GitHub Actions hämtar datan från ATG varje vardagskväll och flera gånger på helgen och sparar den i repot. Tiden högst upp visar när den hämtades.</p>
+      <p class="src">Källa: <a id="srcLink" href="https://www.atg.se/V75" target="_blank" rel="noopener">atg.se</a></p>
     </div>
   </section>
   <section class="panel" id="p-prov" hidden>
@@ -705,13 +719,13 @@ h2{font-size:1.25rem;font-weight:800}
       <p class="small" id="provStatus">Läser provspelen…</p>
     </div>
     <div class="card"><h2>Dagens Dubbel och Lunchdubbel</h2><div class="tbl"><table id="provDD"></table></div></div>
-    <div class="card"><h2>V85, V65, V64 och GS75</h2><div class="tbl"><table id="provV"></table></div><p class="small">Kupongerna kostar upp till 100 kr. Max chans tar de hästar som oftast vinner, Värde väger in hästar som är spelade för lite.</p></div>
+    <div class="card"><h2>V75, V65, V64 och GS75</h2><div class="tbl"><table id="provV"></table></div><p class="small">Kupongerna kostar upp till 100 kr. Max chans tar de hästar som oftast vinner, Värde väger in hästar som är spelade för lite.</p></div>
     <div class="card"><h2>Senaste omgångarna</h2><div class="rlist" id="provList"></div></div>
     <div class="card"><p>Skillnaderna betyder lite förrän det finns minst 100–200 rättade omgångar per spelform, så ge det några veckor. 100 % betyder att strategin fått tillbaka lika mycket som den satsat.</p><p>Det är lagligt: appen läser bara ATG:s öppna odds och resultat och spelar ingenting på riktigt.</p></div>
   </section>
 
   <footer class="disclaimer">
-    <p><strong>Spela bara för pengar du har råd att förlora.</strong> Travhästarna är ett privat analysverktyg, inga speltips. Modellen bygger på historisk data och ger ingen garanti att vinna. Det mesta som satsas på V85 går förlorat, och i snitt betalas 65 % av insatsen tillbaka.</p>
+    <p><strong>Spela bara för pengar du har råd att förlora.</strong> Travhästarna är ett privat analysverktyg, inga speltips. Modellen bygger på historisk data och ger ingen garanti att vinna. Det mesta som satsas på V-spelen går förlorat, och i snitt betalas 65 % av insatsen tillbaka.</p>
     <p>18-årsgräns för spel. Behöver du pausa allt spel: <a href="https://www.spelpaus.se" target="_blank" rel="noopener">spelpaus.se</a>. Stöd och råd: <a href="https://www.stodlinjen.se" target="_blank" rel="noopener">Stödlinjen</a>, 020-81 91 00.</p>
     <p>Appen har ingen koppling till ATG. Data hämtas från ATG:s webbplats.</p>
     <p><a href="#" id="logout">Lås appen</a> på den här enheten.</p>
@@ -810,9 +824,10 @@ document.getElementById("logout").addEventListener("click",e=>{e.preventDefault(
 })();
 // spelformerna: avdelningar, radpris, toppottens andel av omsättningen och lägsta vinstklass.
 // Radpriset för V65, V64 och GS75 är uppskattat ur ATG:s utdelningar (samma metod ger 0,51 kr för V85, där det är 0,50 kr).
-const GAMES={V85:{n:8,price:0.5,top:0.195,low:5},V65:{n:6,price:1,top:0.38,low:5},V64:{n:6,price:1,top:0.359,low:4},GS75:{n:7,price:1,top:0.297,low:5}};
+// V75 kom tillbaka i stället för V85 i november 2026: 7 rätt får 26 %, 6 rätt 13 % och 5 rätt 26 % av omsättningen.
+const GAMES={V75:{n:7,price:0.5,top:0.26,low:5},V65:{n:6,price:1,top:0.38,low:5},V64:{n:6,price:1,top:0.359,low:4},GS75:{n:7,price:1,top:0.297,low:5}};
 for(const k in GAMES){const f=k.toLowerCase();Object.assign(GAMES[k],{file:`data/${f}.enc`,hist:`data/${f}-hist.enc`,histMonth:m=>`data/${f}-hist-${m}.enc`})}
-let GAME="V85";try{GAME=localStorage.getItem("v85-game")||"V85"}catch(e){}if(!GAMES[GAME])GAME="V85";
+let GAME="V75";try{GAME=localStorage.getItem("v85-game")||"V75"}catch(e){}if(!GAMES[GAME])GAME="V75";
 const G=GAMES[GAME];
 document.querySelectorAll(".gn").forEach(e=>e.textContent=G.n);document.querySelectorAll(".gname").forEach(e=>e.textContent=GAME);
 document.getElementById("srcLink").href="https://www.atg.se/"+GAME;
@@ -824,8 +839,8 @@ document.querySelectorAll("#gameSel button").forEach(b=>{b.setAttribute("aria-ch
 const el=id=>document.getElementById(id);
 const PANELS={"t-hem":"p-hem","t-spel":"p-spel","t-dd":"p-dd","t-kassa":"p-kassa","t-andel":"p-andel","t-hist":"p-hist","t-inst":"p-inst","t-logg":"p-logg","t-prov":"p-prov"};
 const TITLE={"t-spel":GAME,"t-dd":"Dubbel","t-kassa":"Spelkassa","t-andel":"Andelar · "+GAME,"t-hist":"Historik · "+GAME,"t-inst":"Modell","t-logg":"Logg och notiser","t-prov":"Provspel"};
-const COLOR={V85:"#34d399",V65:"#60a5fa",V64:"#a78bfa",GS75:"#fb923c",DD:"#2dd4bf",LD:"#fbbf24"};
-const NAME={V85:"V85",V65:"V65",V64:"V64",GS75:"GS75",DD:"Dagens Dubbel",LD:"Lunchdubbel"};
+const COLOR={V75:"#34d399",V85:"#34d399",V65:"#60a5fa",V64:"#a78bfa",GS75:"#fb923c",DD:"#2dd4bf",LD:"#fbbf24"};
+const NAME={V75:"V75",V85:"V85",V65:"V65",V64:"V64",GS75:"GS75",DD:"Dagens Dubbel",LD:"Lunchdubbel"};
 document.body.dataset.tint="V85";el("gIc").textContent=GAME;
 el("hDate").textContent=new Date().toLocaleDateString("sv-SE",{weekday:"long",day:"numeric",month:"long"});
 window.goTab=(t,opt={})=>{
@@ -905,7 +920,7 @@ setInterval(()=>{const c=el("hCd");if(c&&EV[0]&&!el("p-hem").hidden)c.innerHTML=
 window.homeLoad=pk=>{
   window.__pk=pk;
   const get=f=>fetch(f,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(b=>b&&openBox(pk,b)).catch(()=>null);
-  const games=["V85","V65","V64","GS75"];
+  const games=["V75","V65","V64","GS75"];
   Promise.all([...games.map(g=>get(`data/${g.toLowerCase()}.enc`)),get("data/dubbel.enc")]).then(res=>{
     const ev=[];
     games.forEach((g,i)=>{const d=res[i];if(!d||!d.cur)return;const c=d.cur;
@@ -1206,6 +1221,9 @@ function renderSpel(){
   else if(RS)items.push({c:"info",t:"Storvinst ger sällan vinst men stora när den kommer. Spela den bara med en liten del av kassan."});
   else if(sys.index>=1)items.push({c:"ok",t:`Kupongen betalar ${fmt(sys.index,1)} gånger snittet när den går in.`});
   else{items.push({c:"warn",t:`Kupongen betalar bara ${fmt(sys.index,1)} gånger snittet när den går in.`,s:"Prova Balans eller Jaga värde, eller avstå."});bad=true}
+  if(!cur.done){
+    if(JP)items.push({c:"ok",t:`Jackpot ${fmt(JP/1e6,1)} Mkr extra i potten, så mer än vanligt går tillbaka.`,s:"Testerna gav ändå under 100 % tillbaka. Spela för nöjes skull, med liten insats."});
+    else{items.push({c:"warn",t:"Ingen jackpot den här omgången.",s:"V-spel utan jackpot gav bara 59–62 % tillbaka i testerna 2025–2026. Spela hellre Dagens Dubbel."});bad=true}}
   const bi=budgetItem(budget,50,"spelBudget");items.push(bi);if(bi.c==="warn")bad=true;
   if(MODE!=="0.5"&&!RS)items.push({c:"info",t:"Balans har varit det jämnaste valet i testerna."});
   $("spelAdvice").innerHTML=adviceHTML(items,bad||cur.done?"wait":"go");
@@ -1312,6 +1330,24 @@ function renderDD(){
     const idx=l.run.map((h,j)=>j).sort((x,y)=>probs[k][y]-probs[k][x]);
     return `<thead><tr><th>Lopp ${l.race} · ${l.track}</th><th>Chans</th><th>Spelad</th><th>Odds</th></tr></thead><tbody>`+
       idx.map(j=>{const h=l.run[j];return `<tr class="${S.includes(j)?"in":""}"><td><b>${h[0]}</b><small>${h[1]}</small></td><td>${pct(probs[k][j])}</td><td>${pct(dq[j]/sdq)}</td><td>${fmt(h[3],h[3]<10?2:0)}</td></tr>`}).join("")+`</tbody>`}).join("");
+
+  // enkel rekommendation: 1 rad favorit-favorit, eller de 3 kombinationer som betalar mest i förhållande till chansen.
+  // Testat på 2 120 omgångar 2024–2026 med slutodds (se Provspel för odds före start).
+  {const R=$("ddRec"),gal=L.some(l=>l.sport==="gallop");
+   const ks=kassaSug(),base=ks&&ks.now>0?ks.sug:20;
+   const r5=x=>Math.max(5,Math.round(x/5)*5);
+   const f0=r0[0],f1=r1[0],o1=co(L[0].run[f0][0],L[1].run[f1][0]);
+   const combos=[];L[0].run.forEach((h,i)=>L[1].run.forEach((g,j)=>{const o=co(h[0],g[0]),P=probs[0][i]*probs[1][j];if(o&&P>=0.02)combos.push({a:h[0],b:g[0],o,v:P*o})}));
+   combos.sort((x,y)=>y.v-x.v);const best=combos.slice(0,3);
+   const s1=r5(base),s3=r5(base/3);
+   const row=(a,b)=>`<span class="row"><span class="num spik">${a}</span>–<span class="num spik">${b}</span></span>`;
+   const stats=ddKind==="dd"?["114 %","109 %"]:["102 %","110 %"];//tillbaka i testet 2024–2026
+   R.innerHTML=(gal?`<div class="stop"><b>Det här är galopp.</b><p style="margin-top:4px">Där har favoriterna gått dåligt i testerna. Hoppa över i dag.</p></div>`:"")+
+    (o1?`<div class="opt"><h4>Förslag 1: en rad<span>${stats[0]} i testet</span></h4><div class="rows">${row(L[0].run[f0][0],L[1].run[f1][0])}</div>
+      <p>Favoriten i båda loppen. Spela <b>${s1} kr</b> på raden. Går den in får du ungefär <b>${kr(Math.round(s1*o1))}</b> (odds ${fmt(o1,2)}).</p></div>`:"")+
+    (best.length===3?`<div class="opt alt"><h4>Förslag 2: tre rader<span>${stats[1]} i testet</span></h4><div class="rows">${best.map(c=>row(c.a,c.b)).join("")}</div>
+      <p>De tre kombinationer som betalar mest i förhållande till chansen. Spela <b>${s3} kr</b> per rad, totalt ${kr(s3*3)}. Går en in får du ${kr(Math.round(s3*Math.min(...best.map(c=>c.o))))}–${kr(Math.round(s3*Math.max(...best.map(c=>c.o))))}.</p></div>`:"")+
+    `<p>Båda träffar ungefär var femte gång, så det blir ofta flera missar i rad. Insatsen är ${ks&&ks.now>0?"cirka 5 % av din kassa":"ett förslag; starta kassan för att få rätt belopp"}. ${ddKind==="ld"?"Lunchdubbel har gått lite sämre än Dagens Dubbel. ":""}Undvik spik på en häst med alla hästar i andra loppet, den gav bara 68 % tillbaka.</p>`}
   current_dd={A:nums(0,A),B:nums(1,B),rows,stake};
   // checklistan för dubbelspelen
   {const items=[freshItem()];let bad=items[0].c!=="ok";
@@ -1332,7 +1368,7 @@ $("ddCopy").addEventListener("click",()=>{const dd=D[ddKind];if(!dd||!current_dd
   try{navigator.clipboard.writeText(txt).then(()=>toast("Förslaget är kopierat"),()=>toast(txt))}catch(e){toast(txt)}});
 function renderHist(){if($("p-hist").hidden){histDirty=true;return}histDirty=false;
   const modes=[[0,"Max chans"],[0.5,"Balans"],[0.8,"Jaga värde"],["s","Storvinst"]];const budgets=[100,250,500,1000];
-  $("testIntro").textContent=`Modellen byggde en kupong för varje budget och spelstil i alla ${hist.length} ${GAME}-omgångar i år, med slutodds och spelprocent från ATG. Siffran visar hur mycket som kom tillbaka per insatt krona, och hur många gånger kupongen tog 8 rätt. Storvinst använder minsta vinst ${minOpts.find(o=>o[0]===MINWIN)[1].toLowerCase()}.`;
+  $("testIntro").textContent=`Modellen byggde en kupong för varje budget och spelstil i alla ${hist.length} ${GAME}-omgångar i år, med slutodds och spelprocent från ATG. Siffran visar hur mycket som kom tillbaka per insatt krona, och hur många gånger kupongen tog ${G.n} rätt. Storvinst använder minsta vinst ${minOpts.find(o=>o[0]===MINWIN)[1].toLowerCase()}.`;
   $("testTbl").innerHTML=`<thead><tr><th>Budget</th>${modes.map(m=>`<th>${m[1]}</th>`).join("")}</tr></thead><tbody>`+
     budgets.map(b=>`<tr><td>${kr(b)}</td>${modes.map(([v])=>{let cost=0,back=0,n8=0;
       hist.forEach(({r,legs})=>{const pr=legs.map(modelProbs);const lk=legs.map(l=>l.horses.map(()=>0));
@@ -1381,7 +1417,7 @@ const DL=true;
 // loggen: odds som GitHub Actions sparat före start
 fetch("data/snapshots/files.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(all=>{
   const g={};all.forEach(x=>{if(x&&x.game)(g[x.game]=g[x.game]||{x,s:[]}).s.push(x)});
-  const KIND={V85:"V85",V65:"V65",dd:"Dagens Dubbel",ld:"Lunchdubbel"};
+  const KIND={V75:"V75",V85:"V85",V65:"V65",V64:"V64",GS75:"GS75",dd:"Dagens Dubbel",ld:"Lunchdubbel"};
   const total=Object.keys(g).length;
   const games=Object.values(g).sort((a,b)=>b.x.date.localeCompare(a.x.date)||a.x.game.localeCompare(b.x.game)).slice(0,20);
   const list=$("loggList");list.textContent="";

@@ -2,7 +2,7 @@
 
 Användning: python3 scripts/provspel.py .work/prov docs/data/prov/index.json
 Körs varje halvtimme av GitHub Actions. Två steg:
-  1. Välj: för dagens V85, V65, V64, GS75, Dagens Dubbel och Lunchdubbel som startar inom 2,5 timmar
+  1. Välj: för dagens V75, V65, V64, GS75, Dagens Dubbel och Lunchdubbel som startar inom 2,5 timmar
      väljs en kupong per strategi med de odds som gäller just då, alltså samma odds som man själv har
      när man spelar. Sparas som <id>.json. GitHubs schema körs ojämnt, så kupongen väljs om vid varje
      körning fram till start; den sista före start är den som räknas.
@@ -16,8 +16,8 @@ from zoneinfo import ZoneInfo
 
 API = "https://www.atg.se/services/racinginfo/v1/api"
 TZ = ZoneInfo("Europe/Stockholm")
-KINDS = ("V85", "V65", "V64", "GS75", "dd", "ld")
-PRICE = {"V85": 0.5, "V65": 1, "V64": 1, "GS75": 1}  # kr per rad, samma som i appen
+KINDS = ("V75", "V65", "V64", "GS75", "dd", "ld")
+PRICE = {"V75": 0.5, "V85": 0.5, "V65": 1, "V64": 1, "GS75": 1}  # kr per rad, samma som i appen
 WINDOW = (5, 150)  # minuter före första start då kupongerna väljs (och väljs om)
 BUDGET = 100      # kr per omgång och strategi
 ALPHA = 1.1       # oddsvikten från kalibreringen
@@ -139,7 +139,7 @@ def dd_result(g, kind):
     return {"winners": [[x["combination"][0], x["combination"][1], (x.get("odds") or 0) / 100] for x in w]}
 
 
-# ---------- V85, V65, V64 och GS75 ----------
+# ---------- V75, V65, V64 och GS75 ----------
 
 def v_pick(g, kind):
     pool = g["pools"][kind]

@@ -1,4 +1,4 @@
-"""Sparar ATG:s odds före start för dagens V85, V65, V64, GS75, Dagens Dubbel och Lunchdubbel.
+"""Sparar ATG:s odds före start för dagens V75, V65, V64, GS75, Dagens Dubbel och Lunchdubbel.
 
 Användning: python3 scripts/atg_snapshot.py .work/snaps [docs/data/snapshots/files.json] [--game <id>]
 (krypteras sedan med scripts/seal.py). Körs varje halvtimme. En omgång loggas när det är högst
@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 API = "https://www.atg.se/services/racinginfo/v1/api"
 TZ = ZoneInfo("Europe/Stockholm")
-KINDS = ("V85", "V65", "V64", "GS75", "dd", "ld")
+KINDS = ("V75", "V65", "V64", "GS75", "dd", "ld")
 NEAR, EARLY = 150, 600  # minuter före start
 
 
