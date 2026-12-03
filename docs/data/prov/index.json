@@ -138,5 +138,15 @@
 "picked": "2026-11-29T17:54+01:00",
 "minsToStart": 21,
 "settled": true
+},
+{
+"id": "ld_2026-12-03_16_3",
+"kind": "ld",
+"date": "2026-12-03",
+"track": "Gävle",
+"start": "2026-12-03T13:04:00",
+"picked": "2026-12-03T11:09+01:00",
+"minsToStart": 115,
+"settled": false
 }
 ]
