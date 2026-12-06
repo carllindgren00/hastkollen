@@ -168,5 +168,15 @@
 "picked": "2026-12-05T18:06+01:00",
 "minsToStart": 77,
 "settled": true
+},
+{
+"id": "V65_2026-12-06_83_2",
+"kind": "V65",
+"date": "2026-12-06",
+"track": "Orkla",
+"start": "2026-12-06T18:30:00",
+"picked": "2026-12-06T18:00+01:00",
+"minsToStart": 30,
+"settled": false
 }
 ]
