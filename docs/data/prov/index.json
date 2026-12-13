@@ -178,5 +178,35 @@
 "picked": "2026-12-06T18:00+01:00",
 "minsToStart": 30,
 "settled": true
+},
+{
+"id": "V65_2026-12-13_63_4",
+"kind": "V65",
+"date": "2026-12-13",
+"track": "Vincennes",
+"start": "2026-12-13T15:15:00",
+"picked": "2026-12-13T14:45+01:00",
+"minsToStart": 29,
+"settled": false
+},
+{
+"id": "GS75_2026-12-13_14_4",
+"kind": "GS75",
+"date": "2026-12-13",
+"track": "Eskilstuna",
+"start": "2026-12-13T15:00:00",
+"picked": "2026-12-13T14:45+01:00",
+"minsToStart": 14,
+"settled": false
+},
+{
+"id": "dd_2026-12-13_14_9",
+"kind": "dd",
+"date": "2026-12-13",
+"track": "Eskilstuna",
+"start": "2026-12-13T16:48:00",
+"picked": "2026-12-13T14:45+01:00",
+"minsToStart": 122,
+"settled": false
 }
 ]
