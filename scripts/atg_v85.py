@@ -133,7 +133,12 @@ def build(cache, today):
             last_done = g
         else:
             open_games.append(g)
-    # närmaste omgång som går att spela på; annars den senast avgjorda
+    # närmaste omgång som går att spela på; annars den senast avgjorda.
+    # En startad omgång kan ligga kvar som "ongoing" i timmar (t.ex. Vincennes),
+    # så en omgång som fortfarande går att spela på går före.
+    bett = [g for g in open_games if g.get("status") == "bettable"]
+    if bett:
+        open_games = bett + [g for g in open_games if g not in bett]
     cur = open_games[0] if open_games else last_done
     if cur is None:
         print(f"::error::Fick ingen {GAME}-omgång från ATG ({len(ids)} omgångar i kalendern, {sum(1 for g in games if g.get('races'))} med lopp).")
@@ -163,7 +168,8 @@ def build(cache, today):
         field.append({"avd": r["number"], "len": leg_len(r), "h": h, "vp": None if vp is None else vp / 100,
                       "w": [s["number"] for s in r["starts"] if (s.get("result") or {}).get("place") == 1]})
     upcoming = [(d, st) for d, gid, st, t in ids if d > cur["races"][0]["date"][:10]]
-    later = [{"date": g["races"][0]["date"][:10], "track": g["races"][0]["track"]["name"]} for g in open_games[1:]]
+    later = [{"date": g["races"][0]["date"][:10], "track": g["races"][0]["track"]["name"]} for g in open_games[1:]
+             if (g["races"][0].get("startTime") or "") > (cur["races"][0].get("startTime") or "")]
     return {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "rounds": rounds[::-1],
