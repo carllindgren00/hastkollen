@@ -719,7 +719,7 @@ h2{font-size:1.25rem;font-weight:800}
       <p class="small" id="provStatus">Läser provspelen…</p>
     </div>
     <div class="card"><h2>Dagens Dubbel och Lunchdubbel</h2><div class="tbl"><table id="provDD"></table></div></div>
-    <div class="card"><h2>V75, V65, V64 och GS75</h2><div class="tbl"><table id="provV"></table></div><p class="small">Kupongerna kostar upp till 100 kr. Max chans tar de hästar som oftast vinner, Värde väger in hästar som är spelade för lite.</p></div>
+    <div class="card"><h2>V75, V65, V64 och GS75</h2><div class="tbl"><table id="provV"></table></div><p class="small">Kupongerna kostar upp till 100 kr. Max chans tar de hästar som oftast vinner, Värde väger in hästar som är spelade för lite, och Skrällvärde gör det ännu mer.</p></div>
     <div class="card"><h2>Senaste omgångarna</h2><div class="rlist" id="provList"></div></div>
     <div class="card"><p>Skillnaderna betyder lite förrän det finns minst 100–200 rättade omgångar per spelform, så ge det några veckor. 100 % betyder att strategin fått tillbaka lika mycket som den satsat.</p><p>Det är lagligt: appen läser bara ATG:s öppna odds och resultat och spelar ingenting på riktigt.</p></div>
   </section>
@@ -932,8 +932,8 @@ window.homeLoad=pk=>{
     renderHome()});
 };
 // provspel: läser låtsaskupongerna och resultaten och räknar ut hur varje strategi har gått
-const PNAME={favfav:"Favorit-favorit, 1 rad",balans4:"Balans, 4 rader",balans10:"Balans, 10 rader",varde4:"Jaga värde, 4 rader",basta3:"Bästa värde, 3 rader",spikalla:"Spik favorit + alla",chans:"Max chans",varde:"Värde"};
-const PORDER=["favfav","balans4","balans10","varde4","basta3","spikalla","chans","varde"];
+const PNAME={favfav:"Favorit-favorit, 1 rad",balans4:"Balans, 4 rader",balans10:"Balans, 10 rader",varde4:"Jaga värde, 4 rader",basta3:"Bästa värde, 3 rader",spikalla:"Spik favorit + alla",chans:"Max chans",varde:"Värde",skrall:"Skrällvärde"};
+const PORDER=["favfav","balans4","balans10","varde4","basta3","spikalla","chans","varde","skrall"];
 const provCache=new Map();let provBusy=false;
 function provScore(pk,rs){
   // vad varje strategi fick tillbaka: {namn:{cost,back}}

@@ -190,7 +190,7 @@ def v_pick(g, kind):
         return {"legs": pick, "rows": rows, "cost": round(rows * price, 2)}
 
     return {"turnover": (pool.get("turnover") or 0) / 100, "jackpot": pool.get("jackpotAmount") or 0,
-            "price": price, "strategies": {"chans": build(0), "varde": build(0.5)}}
+            "price": price, "strategies": {"chans": build(0), "varde": build(0.5), "skrall": build(1.5)}}
 
 
 def v_result(g, kind):
