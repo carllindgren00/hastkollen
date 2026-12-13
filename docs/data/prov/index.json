@@ -205,8 +205,18 @@
 "date": "2026-12-13",
 "track": "Eskilstuna",
 "start": "2026-12-13T16:48:00",
-"picked": "2026-12-13T15:45+01:00",
-"minsToStart": 71,
+"picked": "2026-12-13T16:01+01:00",
+"minsToStart": 56,
+"settled": false
+},
+{
+"id": "V65_2026-12-13_83_2",
+"kind": "V65",
+"date": "2026-12-13",
+"track": "Orkla",
+"start": "2026-12-13T18:30:00",
+"picked": "2026-12-13T16:01+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
