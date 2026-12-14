@@ -228,5 +228,15 @@
 "picked": "2026-12-14T12:45+01:00",
 "minsToStart": 18,
 "settled": true
+},
+{
+"id": "V65_2026-12-14_82_1",
+"kind": "V65",
+"date": "2026-12-14",
+"track": "Jarlsberg",
+"start": "2026-12-14T18:55:00",
+"picked": "2026-12-14T16:30+01:00",
+"minsToStart": 144,
+"settled": false
 }
 ]
