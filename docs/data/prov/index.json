@@ -218,5 +218,15 @@
 "picked": "2026-12-13T18:22+01:00",
 "minsToStart": 7,
 "settled": true
+},
+{
+"id": "ld_2026-12-14_32_3",
+"kind": "ld",
+"date": "2026-12-14",
+"track": "Örebro",
+"start": "2026-12-14T13:04:00",
+"picked": "2026-12-14T10:45+01:00",
+"minsToStart": 138,
+"settled": false
 }
 ]
