@@ -235,8 +235,18 @@
 "date": "2026-12-14",
 "track": "Jarlsberg",
 "start": "2026-12-14T18:55:00",
-"picked": "2026-12-14T16:45+01:00",
-"minsToStart": 129,
+"picked": "2026-12-14T17:01+01:00",
+"minsToStart": 114,
+"settled": false
+},
+{
+"id": "V64_2026-12-14_12_4",
+"kind": "V64",
+"date": "2026-12-14",
+"track": "Bollnäs",
+"start": "2026-12-14T19:30:00",
+"picked": "2026-12-14T17:01+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
