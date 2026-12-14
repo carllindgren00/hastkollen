@@ -235,8 +235,8 @@
 "date": "2026-12-14",
 "track": "Jarlsberg",
 "start": "2026-12-14T18:55:00",
-"picked": "2026-12-14T18:30+01:00",
-"minsToStart": 24,
+"picked": "2026-12-14T18:45+01:00",
+"minsToStart": 9,
 "settled": false
 },
 {
@@ -245,8 +245,8 @@
 "date": "2026-12-14",
 "track": "Bollnäs",
 "start": "2026-12-14T19:30:00",
-"picked": "2026-12-14T18:30+01:00",
-"minsToStart": 59,
+"picked": "2026-12-14T18:45+01:00",
+"minsToStart": 44,
 "settled": false
 },
 {
@@ -255,8 +255,8 @@
 "date": "2026-12-14",
 "track": "Bollnäs",
 "start": "2026-12-14T20:56:00",
-"picked": "2026-12-14T18:30+01:00",
-"minsToStart": 145,
+"picked": "2026-12-14T18:45+01:00",
+"minsToStart": 130,
 "settled": false
 }
 ]
