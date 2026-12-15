@@ -268,5 +268,15 @@
 "picked": "2026-12-15T13:01+01:00",
 "minsToStart": 7,
 "settled": true
+},
+{
+"id": "V65_2026-12-15_77_3",
+"kind": "V65",
+"date": "2026-12-15",
+"track": "Bergen",
+"start": "2026-12-15T19:40:00",
+"picked": "2026-12-15T17:15+01:00",
+"minsToStart": 144,
+"settled": false
 }
 ]
