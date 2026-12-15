@@ -237,7 +237,7 @@
 "start": "2026-12-14T18:55:00",
 "picked": "2026-12-14T18:45+01:00",
 "minsToStart": 9,
-"settled": false
+"settled": true
 },
 {
 "id": "V64_2026-12-14_12_4",
