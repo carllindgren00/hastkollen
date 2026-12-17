@@ -308,5 +308,15 @@
 "picked": "2026-12-17T15:15+01:00",
 "minsToStart": 29,
 "settled": "void"
+},
+{
+"id": "V65_2026-12-17_99_1",
+"kind": "V65",
+"date": "2026-12-17",
+"track": "Sörlandet",
+"start": "2026-12-17T18:55:00",
+"picked": "2026-12-17T16:30+01:00",
+"minsToStart": 144,
+"settled": false
 }
 ]
