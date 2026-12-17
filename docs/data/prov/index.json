@@ -315,8 +315,8 @@
 "date": "2026-12-17",
 "track": "Sörlandet",
 "start": "2026-12-17T18:55:00",
-"picked": "2026-12-17T17:30+01:00",
-"minsToStart": 84,
+"picked": "2026-12-17T17:45+01:00",
+"minsToStart": 69,
 "settled": false
 },
 {
@@ -325,8 +325,8 @@
 "date": "2026-12-17",
 "track": "Bergsåker",
 "start": "2026-12-17T19:30:00",
-"picked": "2026-12-17T17:30+01:00",
-"minsToStart": 119,
+"picked": "2026-12-17T17:45+01:00",
+"minsToStart": 104,
 "settled": false
 }
 ]
