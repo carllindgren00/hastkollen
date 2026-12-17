@@ -315,8 +315,8 @@
 "date": "2026-12-17",
 "track": "Sörlandet",
 "start": "2026-12-17T18:55:00",
-"picked": "2026-12-17T18:15+01:00",
-"minsToStart": 39,
+"picked": "2026-12-17T18:30+01:00",
+"minsToStart": 24,
 "settled": false
 },
 {
@@ -325,8 +325,18 @@
 "date": "2026-12-17",
 "track": "Bergsåker",
 "start": "2026-12-17T19:30:00",
-"picked": "2026-12-17T18:15+01:00",
-"minsToStart": 74,
+"picked": "2026-12-17T18:30+01:00",
+"minsToStart": 59,
+"settled": false
+},
+{
+"id": "dd_2026-12-17_9_9",
+"kind": "dd",
+"date": "2026-12-17",
+"track": "Bergsåker",
+"start": "2026-12-17T20:56:00",
+"picked": "2026-12-17T18:30+01:00",
+"minsToStart": 145,
 "settled": false
 }
 ]
