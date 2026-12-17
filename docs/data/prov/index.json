@@ -298,5 +298,15 @@
 "picked": "2026-12-16T21:30+01:00",
 "minsToStart": 9,
 "settled": true
+},
+{
+"id": "ld_2026-12-17_7_4",
+"kind": "ld",
+"date": "2026-12-17",
+"track": "Jägersro",
+"start": "2026-12-17T15:45:00",
+"picked": "2026-12-17T13:15+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
