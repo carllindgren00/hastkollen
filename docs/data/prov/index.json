@@ -365,8 +365,8 @@
 "date": "2026-12-18",
 "track": "Kalmar",
 "start": "2026-12-18T19:30:00",
-"picked": "2026-12-18T18:31+01:00",
-"minsToStart": 59,
+"picked": "2026-12-18T18:45+01:00",
+"minsToStart": 44,
 "settled": false
 },
 {
@@ -375,8 +375,8 @@
 "date": "2026-12-18",
 "track": "Kalmar",
 "start": "2026-12-18T20:56:00",
-"picked": "2026-12-18T18:31+01:00",
-"minsToStart": 145,
+"picked": "2026-12-18T18:45+01:00",
+"minsToStart": 130,
 "settled": false
 }
 ]
