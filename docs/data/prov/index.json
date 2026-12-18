@@ -358,5 +358,15 @@
 "picked": "2026-12-18T14:01+01:00",
 "minsToStart": 9,
 "settled": true
+},
+{
+"id": "V64_2026-12-18_19_4",
+"kind": "V64",
+"date": "2026-12-18",
+"track": "Kalmar",
+"start": "2026-12-18T19:30:00",
+"picked": "2026-12-18T17:01+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
