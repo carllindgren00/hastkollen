@@ -397,7 +397,7 @@
 "start": "2026-12-19T15:00:00",
 "picked": "2026-12-19T14:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "dd_2026-12-19_18_10",
@@ -407,7 +407,7 @@
 "start": "2026-12-19T16:50:00",
 "picked": "2026-12-19T16:45+01:00",
 "minsToStart": 7,
-"settled": false
+"settled": true
 },
 {
 "id": "V65_2026-12-19_83_4",
@@ -415,8 +415,8 @@
 "date": "2026-12-19",
 "track": "Orkla",
 "start": "2026-12-19T19:23:00",
-"picked": "2026-12-19T17:15+01:00",
-"minsToStart": 127,
+"picked": "2026-12-19T17:30+01:00",
+"minsToStart": 112,
 "settled": false
 }
 ]
