@@ -385,8 +385,8 @@
 "date": "2026-12-19",
 "track": "Halmstad",
 "start": "2026-12-19T14:14:00",
-"picked": "2026-12-19T13:45+01:00",
-"minsToStart": 28,
+"picked": "2026-12-19T14:01+01:00",
+"minsToStart": 13,
 "settled": false
 },
 {
@@ -395,8 +395,8 @@
 "date": "2026-12-19",
 "track": "Halmstad",
 "start": "2026-12-19T15:00:00",
-"picked": "2026-12-19T13:45+01:00",
-"minsToStart": 74,
+"picked": "2026-12-19T14:01+01:00",
+"minsToStart": 59,
 "settled": false
 }
 ]
