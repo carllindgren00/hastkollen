@@ -387,7 +387,7 @@
 "start": "2026-12-19T14:14:00",
 "picked": "2026-12-19T14:01+01:00",
 "minsToStart": 13,
-"settled": false
+"settled": true
 },
 {
 "id": "V75_2026-12-19_18_5",
@@ -395,8 +395,8 @@
 "date": "2026-12-19",
 "track": "Halmstad",
 "start": "2026-12-19T15:00:00",
-"picked": "2026-12-19T14:31+01:00",
-"minsToStart": 29,
+"picked": "2026-12-19T14:45+01:00",
+"minsToStart": 14,
 "settled": false
 },
 {
@@ -405,8 +405,8 @@
 "date": "2026-12-19",
 "track": "Halmstad",
 "start": "2026-12-19T16:50:00",
-"picked": "2026-12-19T14:31+01:00",
-"minsToStart": 139,
+"picked": "2026-12-19T14:45+01:00",
+"minsToStart": 124,
 "settled": false
 }
 ]
