@@ -455,8 +455,8 @@
 "date": "2026-12-20",
 "track": "Gävle",
 "start": "2026-12-20T16:48:00",
-"picked": "2026-12-20T16:16+01:00",
-"minsToStart": 32,
+"picked": "2026-12-20T16:30+01:00",
+"minsToStart": 17,
 "settled": false
 },
 {
@@ -465,8 +465,8 @@
 "date": "2026-12-20",
 "track": "Jarlsberg",
 "start": "2026-12-20T18:30:00",
-"picked": "2026-12-20T16:16+01:00",
-"minsToStart": 134,
+"picked": "2026-12-20T16:30+01:00",
+"minsToStart": 119,
 "settled": false
 }
 ]
