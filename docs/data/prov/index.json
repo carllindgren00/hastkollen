@@ -435,8 +435,8 @@
 "date": "2026-12-20",
 "track": "Gävle",
 "start": "2026-12-20T15:00:00",
-"picked": "2026-12-20T14:15+01:00",
-"minsToStart": 44,
+"picked": "2026-12-20T14:30+01:00",
+"minsToStart": 29,
 "settled": false
 },
 {
@@ -445,8 +445,18 @@
 "date": "2026-12-20",
 "track": "Vincennes",
 "start": "2026-12-20T15:15:00",
-"picked": "2026-12-20T14:15+01:00",
-"minsToStart": 59,
+"picked": "2026-12-20T14:30+01:00",
+"minsToStart": 44,
+"settled": false
+},
+{
+"id": "dd_2026-12-20_16_9",
+"kind": "dd",
+"date": "2026-12-20",
+"track": "Gävle",
+"start": "2026-12-20T16:48:00",
+"picked": "2026-12-20T14:30+01:00",
+"minsToStart": 137,
 "settled": false
 }
 ]
