@@ -425,8 +425,8 @@
 "date": "2026-12-20",
 "track": "Charlottenlund",
 "start": "2026-12-20T13:28:00",
-"picked": "2026-12-20T12:45+01:00",
-"minsToStart": 42,
+"picked": "2026-12-20T13:01+01:00",
+"minsToStart": 27,
 "settled": false
 },
 {
@@ -435,8 +435,8 @@
 "date": "2026-12-20",
 "track": "Gävle",
 "start": "2026-12-20T15:00:00",
-"picked": "2026-12-20T12:45+01:00",
-"minsToStart": 134,
+"picked": "2026-12-20T13:01+01:00",
+"minsToStart": 119,
 "settled": false
 },
 {
@@ -445,8 +445,8 @@
 "date": "2026-12-20",
 "track": "Vincennes",
 "start": "2026-12-20T15:15:00",
-"picked": "2026-12-20T12:45+01:00",
-"minsToStart": 149,
+"picked": "2026-12-20T13:01+01:00",
+"minsToStart": 134,
 "settled": false
 }
 ]
