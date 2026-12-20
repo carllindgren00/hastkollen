@@ -3430,5 +3430,13 @@
 "track": "Charlottenlund",
 "taken": "2026-12-20T11:15+01:00",
 "minsToStart": 132
+},
+{
+"id": "ld_2026-12-20_55_3_202612201131",
+"game": "ld_2026-12-20_55_3",
+"date": "2026-12-20",
+"track": "Charlottenlund",
+"taken": "2026-12-20T11:31+01:00",
+"minsToStart": 117
 }
 ]
