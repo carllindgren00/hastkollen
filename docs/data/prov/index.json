@@ -425,8 +425,18 @@
 "date": "2026-12-20",
 "track": "Charlottenlund",
 "start": "2026-12-20T13:28:00",
-"picked": "2026-12-20T12:15+01:00",
-"minsToStart": 72,
+"picked": "2026-12-20T12:30+01:00",
+"minsToStart": 57,
+"settled": false
+},
+{
+"id": "GS75_2026-12-20_16_4",
+"kind": "GS75",
+"date": "2026-12-20",
+"track": "Gävle",
+"start": "2026-12-20T15:00:00",
+"picked": "2026-12-20T12:30+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
