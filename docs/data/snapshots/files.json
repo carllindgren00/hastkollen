@@ -3414,5 +3414,13 @@
 "track": "Jarlsberg",
 "taken": "2026-12-20T08:31+01:00",
 "minsToStart": 599
+},
+{
+"id": "ld_2026-12-20_55_3_202612201101",
+"game": "ld_2026-12-20_55_3",
+"date": "2026-12-20",
+"track": "Charlottenlund",
+"taken": "2026-12-20T11:01+01:00",
+"minsToStart": 147
 }
 ]
