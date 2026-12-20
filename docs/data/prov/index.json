@@ -437,7 +437,7 @@
 "start": "2026-12-20T15:00:00",
 "picked": "2026-12-20T14:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "V65_2026-12-20_63_4",
@@ -457,7 +457,7 @@
 "start": "2026-12-20T16:48:00",
 "picked": "2026-12-20T16:30+01:00",
 "minsToStart": 17,
-"settled": false
+"settled": true
 },
 {
 "id": "V65_2026-12-20_82_1",
@@ -465,8 +465,8 @@
 "date": "2026-12-20",
 "track": "Jarlsberg",
 "start": "2026-12-20T18:30:00",
-"picked": "2026-12-20T17:15+01:00",
-"minsToStart": 74,
+"picked": "2026-12-20T17:31+01:00",
+"minsToStart": 59,
 "settled": false
 }
 ]
