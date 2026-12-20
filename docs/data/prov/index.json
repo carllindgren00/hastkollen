@@ -427,7 +427,7 @@
 "start": "2026-12-20T13:28:00",
 "picked": "2026-12-20T13:15+01:00",
 "minsToStart": 12,
-"settled": false
+"settled": true
 },
 {
 "id": "GS75_2026-12-20_16_4",
@@ -435,8 +435,8 @@
 "date": "2026-12-20",
 "track": "Gävle",
 "start": "2026-12-20T15:00:00",
-"picked": "2026-12-20T13:45+01:00",
-"minsToStart": 74,
+"picked": "2026-12-20T14:01+01:00",
+"minsToStart": 59,
 "settled": false
 },
 {
@@ -445,8 +445,8 @@
 "date": "2026-12-20",
 "track": "Vincennes",
 "start": "2026-12-20T15:15:00",
-"picked": "2026-12-20T13:45+01:00",
-"minsToStart": 89,
+"picked": "2026-12-20T14:01+01:00",
+"minsToStart": 74,
 "settled": false
 }
 ]
