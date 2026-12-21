@@ -485,8 +485,8 @@
 "date": "2026-12-21",
 "track": "Forus",
 "start": "2026-12-21T18:55:00",
-"picked": "2026-12-21T18:15+01:00",
-"minsToStart": 39,
+"picked": "2026-12-21T18:31+01:00",
+"minsToStart": 24,
 "settled": false
 },
 {
@@ -495,8 +495,18 @@
 "date": "2026-12-21",
 "track": "Färjestad",
 "start": "2026-12-21T19:30:00",
-"picked": "2026-12-21T18:15+01:00",
-"minsToStart": 74,
+"picked": "2026-12-21T18:31+01:00",
+"minsToStart": 59,
+"settled": false
+},
+{
+"id": "dd_2026-12-21_15_8",
+"kind": "dd",
+"date": "2026-12-21",
+"track": "Färjestad",
+"start": "2026-12-21T20:56:00",
+"picked": "2026-12-21T18:31+01:00",
+"minsToStart": 145,
 "settled": false
 }
 ]
