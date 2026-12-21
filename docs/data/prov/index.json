@@ -505,8 +505,8 @@
 "date": "2026-12-21",
 "track": "Färjestad",
 "start": "2026-12-21T20:56:00",
-"picked": "2026-12-21T20:15+01:00",
-"minsToStart": 40,
+"picked": "2026-12-21T20:30+01:00",
+"minsToStart": 25,
 "settled": false
 }
 ]
