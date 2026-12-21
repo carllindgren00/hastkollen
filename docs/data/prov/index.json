@@ -485,8 +485,8 @@
 "date": "2026-12-21",
 "track": "Forus",
 "start": "2026-12-21T18:55:00",
-"picked": "2026-12-21T17:01+01:00",
-"minsToStart": 114,
+"picked": "2026-12-21T17:15+01:00",
+"minsToStart": 99,
 "settled": false
 },
 {
@@ -495,8 +495,8 @@
 "date": "2026-12-21",
 "track": "Färjestad",
 "start": "2026-12-21T19:30:00",
-"picked": "2026-12-21T17:01+01:00",
-"minsToStart": 149,
+"picked": "2026-12-21T17:15+01:00",
+"minsToStart": 134,
 "settled": false
 }
 ]
