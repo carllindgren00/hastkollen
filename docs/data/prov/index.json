@@ -497,7 +497,7 @@
 "start": "2026-12-21T19:30:00",
 "picked": "2026-12-21T19:15+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "dd_2026-12-21_15_8",
@@ -507,6 +507,6 @@
 "start": "2026-12-21T20:56:00",
 "picked": "2026-12-21T20:45+01:00",
 "minsToStart": 10,
-"settled": false
+"settled": true
 }
 ]
