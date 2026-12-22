@@ -518,5 +518,15 @@
 "picked": "2026-12-22T12:45+01:00",
 "minsToStart": 18,
 "settled": true
+},
+{
+"id": "V64_2026-12-22_7_4",
+"kind": "V64",
+"date": "2026-12-22",
+"track": "Jägersro",
+"start": "2026-12-22T19:30:00",
+"picked": "2026-12-22T17:01+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
