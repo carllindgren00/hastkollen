@@ -565,8 +565,8 @@
 "date": "2026-12-23",
 "track": "Bollnäs",
 "start": "2026-12-23T20:00:00",
-"picked": "2026-12-23T20:01+01:00",
-"minsToStart": 29,
+"picked": "2026-12-23T20:15+01:00",
+"minsToStart": 14,
 "settled": false
 },
 {
@@ -575,8 +575,8 @@
 "date": "2026-12-23",
 "track": "Bollnäs",
 "start": "2026-12-23T22:17:00",
-"picked": "2026-12-23T20:01+01:00",
-"minsToStart": 136,
+"picked": "2026-12-23T20:15+01:00",
+"minsToStart": 121,
 "settled": false
 }
 ]
