@@ -558,5 +558,15 @@
 "picked": "2026-12-23T16:15+01:00",
 "minsToStart": 14,
 "settled": false
+},
+{
+"id": "V75_2026-12-23_12_5",
+"kind": "V75",
+"date": "2026-12-23",
+"track": "Bollnäs",
+"start": "2026-12-23T20:00:00",
+"picked": "2026-12-23T17:31+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
