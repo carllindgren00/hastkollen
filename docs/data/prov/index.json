@@ -538,5 +538,15 @@
 "picked": "2026-12-22T21:01+01:00",
 "minsToStart": 16,
 "settled": true
+},
+{
+"id": "ld_2026-12-23_8_3",
+"kind": "ld",
+"date": "2026-12-23",
+"track": "Axevalla",
+"start": "2026-12-23T13:04:00",
+"picked": "2026-12-23T10:45+01:00",
+"minsToStart": 138,
+"settled": false
 }
 ]
