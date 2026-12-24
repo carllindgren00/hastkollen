@@ -585,8 +585,28 @@
 "date": "2026-12-24",
 "track": "Eskilstuna",
 "start": "2026-12-24T10:00:00",
-"picked": "2026-12-24T08:15+01:00",
-"minsToStart": 104,
+"picked": "2026-12-24T08:31+01:00",
+"minsToStart": 89,
+"settled": false
+},
+{
+"id": "V64_2026-12-24_54_1",
+"kind": "V64",
+"date": "2026-12-24",
+"track": "Skive",
+"start": "2026-12-24T11:00:00",
+"picked": "2026-12-24T08:31+01:00",
+"minsToStart": 149,
+"settled": false
+},
+{
+"id": "ld_2026-12-24_14_5",
+"kind": "ld",
+"date": "2026-12-24",
+"track": "Eskilstuna",
+"start": "2026-12-24T11:00:00",
+"picked": "2026-12-24T08:31+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
