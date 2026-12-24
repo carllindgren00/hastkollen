@@ -597,7 +597,7 @@
 "start": "2026-12-24T11:00:00",
 "picked": "2026-12-24T10:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "ld_2026-12-24_14_5",
@@ -617,6 +617,6 @@
 "start": "2026-12-24T12:20:00",
 "picked": "2026-12-24T12:01+01:00",
 "minsToStart": 19,
-"settled": false
+"settled": true
 }
 ]
