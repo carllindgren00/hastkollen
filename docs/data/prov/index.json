@@ -595,8 +595,8 @@
 "date": "2026-12-24",
 "track": "Skive",
 "start": "2026-12-24T11:00:00",
-"picked": "2026-12-24T10:31+01:00",
-"minsToStart": 29,
+"picked": "2026-12-24T10:45+01:00",
+"minsToStart": 14,
 "settled": false
 },
 {
@@ -605,8 +605,8 @@
 "date": "2026-12-24",
 "track": "Eskilstuna",
 "start": "2026-12-24T11:00:00",
-"picked": "2026-12-24T10:31+01:00",
-"minsToStart": 29,
+"picked": "2026-12-24T10:45+01:00",
+"minsToStart": 14,
 "settled": false
 },
 {
@@ -615,8 +615,8 @@
 "date": "2026-12-24",
 "track": "Skive",
 "start": "2026-12-24T12:20:00",
-"picked": "2026-12-24T10:31+01:00",
-"minsToStart": 109,
+"picked": "2026-12-24T10:45+01:00",
+"minsToStart": 94,
 "settled": false
 }
 ]
