@@ -635,8 +635,8 @@
 "date": "2026-12-25",
 "track": "Umåker",
 "start": "2026-12-25T15:00:00",
-"picked": "2026-12-25T15:01+01:00",
-"minsToStart": 59,
+"picked": "2026-12-25T15:15+01:00",
+"minsToStart": 44,
 "settled": false
 }
 ]
