@@ -625,8 +625,18 @@
 "date": "2026-12-25",
 "track": "Umåker",
 "start": "2026-12-25T14:14:00",
-"picked": "2026-12-25T12:15+01:00",
-"minsToStart": 118,
+"picked": "2026-12-25T12:30+01:00",
+"minsToStart": 103,
+"settled": false
+},
+{
+"id": "V75_2026-12-25_27_5",
+"kind": "V75",
+"date": "2026-12-25",
+"track": "Umåker",
+"start": "2026-12-25T15:00:00",
+"picked": "2026-12-25T12:30+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
