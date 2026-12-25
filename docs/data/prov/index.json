@@ -618,5 +618,15 @@
 "picked": "2026-12-24T12:01+01:00",
 "minsToStart": 19,
 "settled": true
+},
+{
+"id": "ld_2026-12-25_27_3",
+"kind": "ld",
+"date": "2026-12-25",
+"track": "Umåker",
+"start": "2026-12-25T14:14:00",
+"picked": "2026-12-25T11:45+01:00",
+"minsToStart": 148,
+"settled": false
 }
 ]
