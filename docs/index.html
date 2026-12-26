@@ -472,7 +472,7 @@ h2{font-size:1.25rem;font-weight:800}
         <div class="mode" id="spelMode" role="radiogroup" aria-label="Spelstil">
           <button type="button" data-v="0" role="radio">Max chans</button>
           <button type="button" data-v="0.5" role="radio">Balans</button>
-          <button type="button" data-v="0.8" role="radio">Jaga värde</button>
+          <button type="button" data-v="1.5" role="radio">Jaga värde</button>
           <button type="button" data-v="s" role="radio">Storvinst</button>
         </div>
         <p class="modehint" id="modeHint"></p>
@@ -720,7 +720,7 @@ h2{font-size:1.25rem;font-weight:800}
     </div>
     <div class="card"><h2>Dagens Dubbel och Lunchdubbel</h2><div class="tbl"><table id="provDD"></table></div></div>
     <div class="card"><h2>V75, V65, V64 och GS75</h2><div class="tbl"><table id="provV"></table></div><p class="small">Kupongerna kostar upp till 100 kr. Max chans tar de hästar som oftast vinner, Värde väger in hästar som är spelade för lite, och Skrällvärde gör det ännu mer.</p></div>
-    <div class="card"><h2>Senaste omgångarna</h2><div class="rlist" id="provList"></div></div>
+    <div class="card"><h2>Senaste omgångarna</h2><p class="small">Beloppet är appens förslag: för Dubbel snittet av Förslag 1 och 2, för V-spelen Jaga värde. Båda kostar 100 kr i provspelen.</p><div class="rlist" id="provList"></div></div>
     <div class="card"><p>Skillnaderna betyder lite förrän det finns minst 100–200 rättade omgångar per spelform, så ge det några veckor. 100 % betyder att strategin fått tillbaka lika mycket som den satsat.</p><p>Det är lagligt: appen läser bara ATG:s öppna odds och resultat och spelar ingenting på riktigt.</p></div>
   </section>
 
@@ -932,7 +932,7 @@ window.homeLoad=pk=>{
     renderHome()});
 };
 // provspel: läser låtsaskupongerna och resultaten och räknar ut hur varje strategi har gått
-const PNAME={favfav:"Favorit-favorit, 1 rad",balans4:"Balans, 4 rader",balans10:"Balans, 10 rader",varde4:"Jaga värde, 4 rader",basta3:"Bästa värde, 3 rader",spikalla:"Spik favorit + alla",chans:"Max chans",varde:"Värde",skrall:"Skrällvärde"};
+const PNAME={favfav:"Favorit-favorit, 1 rad",balans4:"Balans, 4 rader",balans10:"Balans, 10 rader",varde4:"Jaga värde, 4 rader",basta3:"Bästa värde, 3 rader",spikalla:"Spik favorit + alla",chans:"Max chans",varde:"Värde",skrall:"Skrällvärde (Jaga värde)"};
 const PORDER=["favfav","balans4","balans10","varde4","basta3","spikalla","chans","varde","skrall"];
 const provCache=new Map();let provBusy=false;
 function provScore(pk,rs){
@@ -986,7 +986,8 @@ async function renderProv(){
       const w=document.createElement("span");w.className="when";
       w.textContent=new Date(r.start).toLocaleDateString("sv-SE",{weekday:"short",day:"numeric",month:"short"})+(best.length?" · träff: "+best.map(([n])=>PNAME[n]).join(", "):" · ingen strategi träffade");
       left.append(h,w);const right=document.createElement("div");right.className="pay";
-      if(best.length){const [n,v]=best[0];const d=Math.round(v.back-v.cost);right.textContent=(d>=0?"+":"")+d+" kr";right.style.color=d>=0?"var(--accent)":""}else right.textContent="–";
+      {const mine=r.score.favfav?["favfav","basta3"]:["skrall"];const sc=mine.map(n=>r.score[n]).filter(Boolean);
+       if(sc.length){const d=Math.round(sc.reduce((t,v)=>t+v.back-v.cost,0)/sc.length);right.textContent=(d>0?"+":"")+d+" kr";right.style.color=d>0?"var(--accent)":""}else right.textContent="–"}
       row.append(left,right);L.append(row)});
   }finally{provBusy=false}
 }
@@ -1147,7 +1148,7 @@ $("roundInfo").textContent=cur.done
 if(!cur.done){$("facit").checked=false;$("facit").parentElement.hidden=true}
 $("presets").innerHTML=[100,250,500,1000].map(v=>`<button type="button" data-v="${v}">${v} kr</button>`).join("");
 $("presets").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("budget").value=b.dataset.v;renderSpel()});
-const modeHints={"0":"Tar med de hästar som ger störst chans att träffa, oavsett hur många andra som spelat dem.","0.5":"Väger chans mot värde. Tar gärna med underspelade hästar om de har rimlig chans.","0.8":"Letar underspelade hästar. Lägre chans att träffa, men betydligt mer pengar när det slår in."};
+const modeHints={"0":"Tar med de hästar som ger störst chans att träffa, oavsett hur många andra som spelat dem.","0.5":"Väger chans mot värde. Tar gärna med underspelade hästar om de har rimlig chans.","1.5":"Satsar hårt på underspelade hästar. Träffar mer sällan, men var den enda V-stilen som gick plus både i testet bakåt och i provspelen."};
 modeHints.s="Väljer enskilda rader med underspelade hästar och tar bort rader som skulle betala för lite. Du träffar sällan, men när du gör det är det stort.";
 document.getElementById("spelMode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;MODE=b.dataset.v;V=MODE==="s"?0.8:+MODE;renderSpel()});
 const minOpts=[[0,"Ingen"],[50000,"50 tkr"],[100000,"100 tkr"],[250000,"250 tkr"],[1000000,"1 Mkr"]];
@@ -1339,15 +1340,15 @@ function renderDD(){
    const f0=r0[0],f1=r1[0],o1=co(L[0].run[f0][0],L[1].run[f1][0]);
    const combos=[];L[0].run.forEach((h,i)=>L[1].run.forEach((g,j)=>{const o=co(h[0],g[0]),P=probs[0][i]*probs[1][j];if(o&&P>=0.02)combos.push({a:h[0],b:g[0],o,v:P*o})}));
    combos.sort((x,y)=>y.v-x.v);const best=combos.slice(0,3);
-   const s1=r5(base),s3=r5(base/3);
+   const s1=5,s3=5;// testläge tills provspelen visar plus med odds före start
    const row=(a,b)=>`<span class="row"><span class="num spik">${a}</span>–<span class="num spik">${b}</span></span>`;
-   const stats=ddKind==="dd"?["114 %","109 %"]:["102 %","110 %"];//tillbaka i testet 2024–2026
+   const stats=["Testläge","Testläge"];
    R.innerHTML=(gal?`<div class="stop"><b>Det här är galopp.</b><p style="margin-top:4px">Där har favoriterna gått dåligt i testerna. Hoppa över i dag.</p></div>`:"")+
-    (o1?`<div class="opt"><h4>Förslag 1: en rad<span>${stats[0]} i testet</span></h4><div class="rows">${row(L[0].run[f0][0],L[1].run[f1][0])}</div>
+    (o1?`<div class="opt"><h4>Förslag 1: en rad<span>${stats[0]}</span></h4><div class="rows">${row(L[0].run[f0][0],L[1].run[f1][0])}</div>
       <p>Favoriten i båda loppen. Spela <b>${s1} kr</b> på raden. Går den in får du ungefär <b>${kr(Math.round(s1*o1))}</b> (odds ${fmt(o1,2)}).</p></div>`:"")+
-    (best.length===3?`<div class="opt alt"><h4>Förslag 2: tre rader<span>${stats[1]} i testet</span></h4><div class="rows">${best.map(c=>row(c.a,c.b)).join("")}</div>
+    (best.length===3?`<div class="opt alt"><h4>Förslag 2: tre rader<span>${stats[1]}</span></h4><div class="rows">${best.map(c=>row(c.a,c.b)).join("")}</div>
       <p>De tre kombinationer som betalar mest i förhållande till chansen. Spela <b>${s3} kr</b> per rad, totalt ${kr(s3*3)}. Går en in får du ${kr(Math.round(s3*Math.min(...best.map(c=>c.o))))}–${kr(Math.round(s3*Math.max(...best.map(c=>c.o))))}.</p></div>`:"")+
-    `<p>Båda träffar ungefär var femte gång, så det blir ofta flera missar i rad. Insatsen är ${ks&&ks.now>0?"cirka 5 % av din kassa":"ett förslag; starta kassan för att få rätt belopp"}. ${ddKind==="ld"?"Lunchdubbel har gått lite sämre än Dagens Dubbel. ":""}Undvik spik på en häst med alla hästar i andra loppet, den gav bara 68 % tillbaka.</p>`}
+    `<div style="margin-top:10px;background:var(--gold-soft);border:1px solid rgba(250,204,21,.35);border-radius:20px;padding:14px 16px"><b>Testläge: spela bara 5 kr per rad.</b><p style="margin-top:4px">Förslagen gick plus i testet bakåt med slutodds, men i provspelen med oddsen före start har de hittills gett under 100 %. Tills provspelen visat plus på runt 100 omgångar är minsta insats det säkra. Spela så nära start som möjligt och tryck Hämta nu först, eftersom oddsen i sista minuten avgör.</p></div><p>Undvik breda kuponger och spik på en häst med alla i andra loppet. De träffar ofta men betalar för lite i längden.</p>`}
   current_dd={A:nums(0,A),B:nums(1,B),rows,stake};
   // checklistan för dubbelspelen
   {const items=[freshItem()];let bad=items[0].c!=="ok";
@@ -1367,7 +1368,7 @@ $("ddCopy").addEventListener("click",()=>{const dd=D[ddKind];if(!dd||!current_dd
   const c=current_dd,txt=`${DDINFO[ddKind].name} ${dd.date}: ${dd.legs[0].track} lopp ${dd.legs[0].race}: ${c.A.join(", ")} · ${dd.legs[1].track} lopp ${dd.legs[1].race}: ${c.B.join(", ")} (${c.rows} rader à ${c.stake} kr = ${c.rows*c.stake} kr)`;
   try{navigator.clipboard.writeText(txt).then(()=>toast("Förslaget är kopierat"),()=>toast(txt))}catch(e){toast(txt)}});
 function renderHist(){if($("p-hist").hidden){histDirty=true;return}histDirty=false;
-  const modes=[[0,"Max chans"],[0.5,"Balans"],[0.8,"Jaga värde"],["s","Storvinst"]];const budgets=[100,250,500,1000];
+  const modes=[[0,"Max chans"],[0.5,"Balans"],[1.5,"Jaga värde"],["s","Storvinst"]];const budgets=[100,250,500,1000];
   $("testIntro").textContent=`Modellen byggde en kupong för varje budget och spelstil i alla ${hist.length} ${GAME}-omgångar i år, med slutodds och spelprocent från ATG. Siffran visar hur mycket som kom tillbaka per insatt krona, och hur många gånger kupongen tog ${G.n} rätt. Storvinst använder minsta vinst ${minOpts.find(o=>o[0]===MINWIN)[1].toLowerCase()}.`;
   $("testTbl").innerHTML=`<thead><tr><th>Budget</th>${modes.map(m=>`<th>${m[1]}</th>`).join("")}</tr></thead><tbody>`+
     budgets.map(b=>`<tr><td>${kr(b)}</td>${modes.map(([v])=>{let cost=0,back=0,n8=0;
@@ -1497,7 +1498,7 @@ $("fetchNow").addEventListener("click",async()=>{
 });
 window.v85State=()=>({budget:$("budget").value,mode:MODE,minwin:MINWIN,tab:Object.keys(tabs).find(t=>$(t).getAttribute("aria-selected")==="true")});
 let saved=null;try{saved=JSON.parse(sessionStorage.getItem("v85-state"));sessionStorage.removeItem("v85-state")}catch(e){}
-if(saved&&saved.budget){$("budget").value=saved.budget;MODE=saved.mode;V=MODE==="s"?0.8:+MODE;MINWIN=+saved.minwin}
+if(saved&&saved.budget){$("budget").value=saved.budget;MODE=saved.mode==="0.8"?"1.5":saved.mode;V=MODE==="s"?0.8:+MODE;MINWIN=+saved.minwin}
 renderWeights();renderSpel();renderHist();renderDD();
 document.querySelector('#dock [data-tab="t-dd"]').hidden=$("t-dd").hidden;
 if(saved&&saved.tab)goTab(saved.tab);

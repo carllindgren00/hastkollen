@@ -1,6 +1,6 @@
 // Nätet först, så att färsk ATG-data alltid vinner. Cachen används bara när hämtningen
 // misslyckas, till exempel offline.
-const CACHE = "travhastarna-v10";
+const CACHE = "travhastarna-v11";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "data/keys.json"];
 
 self.addEventListener("install", e => {
