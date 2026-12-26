@@ -665,8 +665,8 @@
 "date": "2026-12-26",
 "track": "Solvalla",
 "start": "2026-12-26T14:14:00",
-"picked": "2026-12-26T12:30+01:00",
-"minsToStart": 103,
+"picked": "2026-12-26T12:45+01:00",
+"minsToStart": 88,
 "settled": false
 },
 {
@@ -675,8 +675,8 @@
 "date": "2026-12-26",
 "track": "Solvalla",
 "start": "2026-12-26T15:00:00",
-"picked": "2026-12-26T12:30+01:00",
-"minsToStart": 149,
+"picked": "2026-12-26T12:45+01:00",
+"minsToStart": 134,
 "settled": false
 }
 ]
