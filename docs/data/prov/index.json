@@ -685,8 +685,18 @@
 "date": "2026-12-26",
 "track": "Solvalla",
 "start": "2026-12-26T16:54:00",
-"picked": "2026-12-26T16:16+01:00",
-"minsToStart": 38,
+"picked": "2026-12-26T16:30+01:00",
+"minsToStart": 23,
+"settled": false
+},
+{
+"id": "V65_2026-12-26_78_2",
+"kind": "V65",
+"date": "2026-12-26",
+"track": "Bjerke",
+"start": "2026-12-26T19:00:00",
+"picked": "2026-12-26T16:30+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
