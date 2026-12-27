@@ -705,8 +705,8 @@
 "date": "2026-12-27",
 "track": "Örebro",
 "start": "2026-12-27T14:14:00",
-"picked": "2026-12-27T12:30+01:00",
-"minsToStart": 103,
+"picked": "2026-12-27T12:45+01:00",
+"minsToStart": 88,
 "settled": false
 },
 {
@@ -715,7 +715,17 @@
 "date": "2026-12-27",
 "track": "Örebro",
 "start": "2026-12-27T15:00:00",
-"picked": "2026-12-27T12:30+01:00",
+"picked": "2026-12-27T12:45+01:00",
+"minsToStart": 134,
+"settled": false
+},
+{
+"id": "V65_2026-12-27_63_4",
+"kind": "V65",
+"date": "2026-12-27",
+"track": "Vincennes",
+"start": "2026-12-27T15:15:00",
+"picked": "2026-12-27T12:45+01:00",
 "minsToStart": 149,
 "settled": false
 }
