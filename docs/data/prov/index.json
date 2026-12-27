@@ -705,8 +705,8 @@
 "date": "2026-12-27",
 "track": "Örebro",
 "start": "2026-12-27T14:14:00",
-"picked": "2026-12-27T13:15+01:00",
-"minsToStart": 58,
+"picked": "2026-12-27T13:30+01:00",
+"minsToStart": 43,
 "settled": false
 },
 {
@@ -715,8 +715,8 @@
 "date": "2026-12-27",
 "track": "Örebro",
 "start": "2026-12-27T15:00:00",
-"picked": "2026-12-27T13:15+01:00",
-"minsToStart": 104,
+"picked": "2026-12-27T13:30+01:00",
+"minsToStart": 89,
 "settled": false
 },
 {
@@ -725,8 +725,8 @@
 "date": "2026-12-27",
 "track": "Vincennes",
 "start": "2026-12-27T15:15:00",
-"picked": "2026-12-27T13:15+01:00",
-"minsToStart": 119,
+"picked": "2026-12-27T13:30+01:00",
+"minsToStart": 104,
 "settled": false
 }
 ]
