@@ -727,7 +727,7 @@
 "start": "2026-12-27T15:15:00",
 "picked": "2026-12-27T15:01+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "dd_2026-12-27_32_10",
@@ -745,8 +745,8 @@
 "date": "2026-12-27",
 "track": "Bergen",
 "start": "2026-12-27T19:00:00",
-"picked": "2026-12-27T18:15+01:00",
-"minsToStart": 44,
+"picked": "2026-12-27T18:30+01:00",
+"minsToStart": 29,
 "settled": false
 }
 ]
