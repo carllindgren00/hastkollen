@@ -745,8 +745,8 @@
 "date": "2026-12-27",
 "track": "Bergen",
 "start": "2026-12-27T19:00:00",
-"picked": "2026-12-27T18:01+01:00",
-"minsToStart": 59,
+"picked": "2026-12-27T18:15+01:00",
+"minsToStart": 44,
 "settled": false
 }
 ]
