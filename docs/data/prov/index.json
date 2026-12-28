@@ -748,5 +748,15 @@
 "picked": "2026-12-27T18:45+01:00",
 "minsToStart": 14,
 "settled": true
+},
+{
+"id": "ld_2026-12-28_18_3",
+"kind": "ld",
+"date": "2026-12-28",
+"track": "Halmstad",
+"start": "2026-12-28T13:04:00",
+"picked": "2026-12-28T10:45+01:00",
+"minsToStart": 138,
+"settled": false
 }
 ]
