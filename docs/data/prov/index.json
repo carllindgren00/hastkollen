@@ -798,5 +798,15 @@
 "picked": "2026-12-29T16:01+01:00",
 "minsToStart": 9,
 "settled": false
+},
+{
+"id": "V75_2026-12-29_54_5",
+"kind": "V75",
+"date": "2026-12-29",
+"track": "Ålborg",
+"start": "2026-12-29T19:30:00",
+"picked": "2026-12-29T17:01+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
