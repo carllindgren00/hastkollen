@@ -835,8 +835,8 @@
 "date": "2026-12-30",
 "track": "Århus",
 "start": "2026-12-30T15:00:00",
-"picked": "2026-12-30T14:01+01:00",
-"minsToStart": 59,
+"picked": "2026-12-30T14:15+01:00",
+"minsToStart": 44,
 "settled": false
 }
 ]
