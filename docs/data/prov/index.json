@@ -837,6 +837,6 @@
 "start": "2026-12-30T15:00:00",
 "picked": "2026-12-30T14:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 }
 ]
