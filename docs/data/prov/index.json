@@ -845,8 +845,8 @@
 "date": "2026-12-30",
 "track": "Bjerke",
 "start": "2026-12-30T19:30:00",
-"picked": "2026-12-30T19:01+01:00",
-"minsToStart": 29,
+"picked": "2026-12-30T19:15+01:00",
+"minsToStart": 14,
 "settled": false
 },
 {
@@ -855,8 +855,8 @@
 "date": "2026-12-30",
 "track": "Bjerke",
 "start": "2026-12-30T21:24:00",
-"picked": "2026-12-30T19:01+01:00",
-"minsToStart": 143,
+"picked": "2026-12-30T19:15+01:00",
+"minsToStart": 128,
 "settled": false
 }
 ]
