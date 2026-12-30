@@ -838,5 +838,15 @@
 "picked": "2026-12-30T14:45+01:00",
 "minsToStart": 14,
 "settled": true
+},
+{
+"id": "V75_2026-12-30_78_3",
+"kind": "V75",
+"date": "2026-12-30",
+"track": "Bjerke",
+"start": "2026-12-30T19:30:00",
+"picked": "2026-12-30T17:01+01:00",
+"minsToStart": 149,
+"settled": false
 }
 ]
