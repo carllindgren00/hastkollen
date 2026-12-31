@@ -875,8 +875,8 @@
 "date": "2026-12-31",
 "track": "Axevalla",
 "start": "2026-12-31T15:00:00",
-"picked": "2026-12-31T14:01+01:00",
-"minsToStart": 59,
+"picked": "2026-12-31T14:15+01:00",
+"minsToStart": 44,
 "settled": false
 }
 ]
