@@ -907,7 +907,7 @@
 "start": "2027-01-01T15:00:00",
 "picked": "2027-01-01T14:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 },
 {
 "id": "dd_2027-01-01_19_9",
@@ -917,7 +917,7 @@
 "start": "2027-01-01T16:48:00",
 "picked": "2027-01-01T16:30+01:00",
 "minsToStart": 17,
-"settled": false
+"settled": true
 },
 {
 "id": "V64_2027-01-01_82_3",
@@ -925,8 +925,8 @@
 "date": "2027-01-01",
 "track": "Jarlsberg",
 "start": "2027-01-01T19:30:00",
-"picked": "2027-01-01T17:01+01:00",
-"minsToStart": 149,
+"picked": "2027-01-01T17:15+01:00",
+"minsToStart": 134,
 "settled": false
 }
 ]
