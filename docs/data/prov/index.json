@@ -888,5 +888,15 @@
 "picked": "2026-12-31T16:45+01:00",
 "minsToStart": 8,
 "settled": true
+},
+{
+"id": "ld_2027-01-01_63_3",
+"kind": "ld",
+"date": "2027-01-01",
+"track": "Vincennes",
+"start": "2027-01-01T13:23:00",
+"picked": "2027-01-01T11:01+01:00",
+"minsToStart": 142,
+"settled": false
 }
 ]
