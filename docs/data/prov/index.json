@@ -897,7 +897,7 @@
 "start": "2027-01-01T13:23:00",
 "picked": "2027-01-01T13:15+01:00",
 "minsToStart": 7,
-"settled": false
+"settled": true
 },
 {
 "id": "GS75_2027-01-01_19_4",
@@ -905,8 +905,18 @@
 "date": "2027-01-01",
 "track": "Kalmar",
 "start": "2027-01-01T15:00:00",
-"picked": "2027-01-01T14:15+01:00",
-"minsToStart": 44,
+"picked": "2027-01-01T14:30+01:00",
+"minsToStart": 29,
+"settled": false
+},
+{
+"id": "dd_2027-01-01_19_9",
+"kind": "dd",
+"date": "2027-01-01",
+"track": "Kalmar",
+"start": "2027-01-01T16:48:00",
+"picked": "2027-01-01T14:30+01:00",
+"minsToStart": 137,
 "settled": false
 }
 ]
