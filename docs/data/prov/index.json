@@ -895,8 +895,8 @@
 "date": "2027-01-01",
 "track": "Vincennes",
 "start": "2027-01-01T13:23:00",
-"picked": "2027-01-01T13:01+01:00",
-"minsToStart": 22,
+"picked": "2027-01-01T13:15+01:00",
+"minsToStart": 7,
 "settled": false
 },
 {
@@ -905,8 +905,8 @@
 "date": "2027-01-01",
 "track": "Kalmar",
 "start": "2027-01-01T15:00:00",
-"picked": "2027-01-01T13:01+01:00",
-"minsToStart": 119,
+"picked": "2027-01-01T13:15+01:00",
+"minsToStart": 104,
 "settled": false
 }
 ]
