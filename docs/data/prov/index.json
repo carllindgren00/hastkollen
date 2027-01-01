@@ -895,8 +895,8 @@
 "date": "2027-01-01",
 "track": "Vincennes",
 "start": "2027-01-01T13:23:00",
-"picked": "2027-01-01T11:15+01:00",
-"minsToStart": 127,
+"picked": "2027-01-01T11:30+01:00",
+"minsToStart": 112,
 "settled": false
 }
 ]
