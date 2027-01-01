@@ -925,8 +925,8 @@
 "date": "2027-01-01",
 "track": "Jarlsberg",
 "start": "2027-01-01T19:30:00",
-"picked": "2027-01-01T19:01+01:00",
-"minsToStart": 29,
+"picked": "2027-01-01T19:15+01:00",
+"minsToStart": 14,
 "settled": false
 }
 ]
