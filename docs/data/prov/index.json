@@ -915,8 +915,8 @@
 "date": "2027-01-01",
 "track": "Kalmar",
 "start": "2027-01-01T16:48:00",
-"picked": "2027-01-01T16:01+01:00",
-"minsToStart": 47,
+"picked": "2027-01-01T16:15+01:00",
+"minsToStart": 32,
 "settled": false
 }
 ]
