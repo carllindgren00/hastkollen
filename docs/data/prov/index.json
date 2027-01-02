@@ -955,8 +955,18 @@
 "date": "2027-01-02",
 "track": "Romme",
 "start": "2027-01-02T16:54:00",
-"picked": "2027-01-02T16:15+01:00",
-"minsToStart": 38,
+"picked": "2027-01-02T16:30+01:00",
+"minsToStart": 23,
+"settled": false
+},
+{
+"id": "V65_2027-01-02_55_3",
+"kind": "V65",
+"date": "2027-01-02",
+"track": "Charlottenlund",
+"start": "2027-01-02T19:00:00",
+"picked": "2027-01-02T16:30+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
