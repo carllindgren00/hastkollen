@@ -945,8 +945,8 @@
 "date": "2027-01-02",
 "track": "Romme",
 "start": "2027-01-02T15:00:00",
-"picked": "2027-01-02T14:01+01:00",
-"minsToStart": 59,
+"picked": "2027-01-02T14:15+01:00",
+"minsToStart": 44,
 "settled": false
 }
 ]
