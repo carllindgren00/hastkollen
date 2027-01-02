@@ -967,6 +967,6 @@
 "start": "2027-01-02T19:00:00",
 "picked": "2027-01-02T18:45+01:00",
 "minsToStart": 14,
-"settled": false
+"settled": true
 }
 ]
