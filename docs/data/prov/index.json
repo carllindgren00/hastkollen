@@ -935,8 +935,18 @@
 "date": "2027-01-02",
 "track": "Romme",
 "start": "2027-01-02T14:14:00",
-"picked": "2027-01-02T12:15+01:00",
-"minsToStart": 118,
+"picked": "2027-01-02T12:30+01:00",
+"minsToStart": 103,
+"settled": false
+},
+{
+"id": "V75_2027-01-02_23_5",
+"kind": "V75",
+"date": "2027-01-02",
+"track": "Romme",
+"start": "2027-01-02T15:00:00",
+"picked": "2027-01-02T12:30+01:00",
+"minsToStart": 149,
 "settled": false
 }
 ]
