@@ -935,8 +935,8 @@
 "date": "2027-01-02",
 "track": "Romme",
 "start": "2027-01-02T14:14:00",
-"picked": "2027-01-02T13:46+01:00",
-"minsToStart": 28,
+"picked": "2027-01-02T14:01+01:00",
+"minsToStart": 13,
 "settled": false
 },
 {
@@ -945,8 +945,8 @@
 "date": "2027-01-02",
 "track": "Romme",
 "start": "2027-01-02T15:00:00",
-"picked": "2027-01-02T13:46+01:00",
-"minsToStart": 74,
+"picked": "2027-01-02T14:01+01:00",
+"minsToStart": 59,
 "settled": false
 }
 ]
